@@ -8,9 +8,10 @@ targets:
     type: application
     platform: iOS
     sources:
-      - Sources
+      - path: App.swift
+      - path: Measurer.swift
     info:
-      path: Sources/Info.plist
+      path: Info.plist
       properties:
         CFBundleDisplayName: Parcel LiDAR
         NSCameraUsageDescription: Koli boyutlarini LiDAR ile olcmek icin kamera gerekli.
